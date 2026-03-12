@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вхід — Роадмап Аліни</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html, body {
+  height: 100%;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #1a0e08;
+  color: #f5ebe0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.bg-gradient {
+  position: fixed;
+  inset: 0;
+  background:
+    radial-gradient(ellipse 60% 50% at 15% 85%, rgba(180, 80, 20, 0.3) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 60% at 85% 15%, rgba(80, 40, 120, 0.2) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.card {
+  position: relative;
+  z-index: 1;
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 24px;
+  padding: 44px 40px;
+  width: 100%;
+  max-width: 380px;
+  text-align: center;
+  backdrop-filter: blur(12px);
+  box-shadow: 0 32px 64px rgba(0,0,0,0.4);
+  animation: popIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275) both;
+}
+
+@keyframes popIn {
+  from { opacity: 0; transform: scale(0.9) translateY(20px); }
+  to   { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.back-link {
+  position: absolute;
+  top: 16px;
+  left: 20px;
+  font-size: 12px;
+  color: rgba(255,255,255,0.3);
+  text-decoration: none;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.back-link:hover { color: rgba(255,255,255,0.7); }
+
+.lock-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.card-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card-sub {
+  font-size: 13px;
+  color: rgba(255,255,255,0.4);
+  margin-bottom: 32px;
+  line-height: 1.6;
+}
+
+/* PIN display */
+.pin-display {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 28px;
+}
+
+.pin-dot {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,0.2);
+  background: transparent;
+  transition: all 0.2s;
+}
+
+.pin-dot.filled {
+  background: #d4a843;
+  border-color: #d4a843;
+  transform: scale(1.1);
+}
+
+.pin-dot.error {
+  background: #e05a5a;
+  border-color: #e05a5a;
+  animation: shake 0.4s ease;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-6px); }
+  40%       { transform: translateX(6px); }
+  60%       { transform: translateX(-4px); }
+  80%       { transform: translateX(4px); }
+}
+
+/* Keypad */
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  max-width: 260px;
+  margin: 0 auto;
+}
+
+.key {
+  height: 60px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.1);
+  background: rgba(255,255,255,0.06);
+  color: #f5ebe0;
+  font-family: 'Nunito', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.key:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.2);
+  transform: scale(1.03);
+}
+
+.key:active {
+  transform: scale(0.95);
+  background: rgba(212, 168, 67, 0.2);
+  border-color: rgba(212, 168, 67, 0.4);
+}
+
+.key.zero {
+  grid-column: 2;
+}
+
+.key.backspace {
+  font-size: 20px;
+  color: rgba(255,255,255,0.5);
+}
+
+.key.empty {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.error-msg {
+  margin-top: 20px;
+  font-size: 13px;
+  color: #e05a5a;
+  font-weight: 600;
+  min-height: 20px;
+  transition: opacity 0.3s;
+}
+
+/* Hint */
+.hint {
+  margin-top: 24px;
+  font-size: 11px;
+  color: rgba(255,255,255,0.18);
+  line-height: 1.6;
+}
+</style>
+</head>
+<body>
+
+<div class="bg-gradient"></div>
+
+<div class="card">
+  <a href="index.html" class="back-link">← назад</a>
+
+  <span class="lock-icon">🔐</span>
+  <h2 class="card-title">Введи код</h2>
+  <p class="card-sub">Тільки для тебе, Аліно 💛</p>
+
+  <div class="pin-display" id="pin-display">
+    <div class="pin-dot" id="d0"></div>
+    <div class="pin-dot" id="d1"></div>
+    <div class="pin-dot" id="d2"></div>
+    <div class="pin-dot" id="d3"></div>
+    <div class="pin-dot" id="d4"></div>
+    <div class="pin-dot" id="d5"></div>
+    <div class="pin-dot" id="d6"></div>
+    <div class="pin-dot" id="d7"></div>
+  </div>
+
+  <div class="keypad" id="keypad">
+    <div class="key" onclick="pressKey('1')">1</div>
+    <div class="key" onclick="pressKey('2')">2</div>
+    <div class="key" onclick="pressKey('3')">3</div>
+    <div class="key" onclick="pressKey('4')">4</div>
+    <div class="key" onclick="pressKey('5')">5</div>
+    <div class="key" onclick="pressKey('6')">6</div>
+    <div class="key" onclick="pressKey('7')">7</div>
+    <div class="key" onclick="pressKey('8')">8</div>
+    <div class="key" onclick="pressKey('9')">9</div>
+    <div class="key empty"></div>
+    <div class="key zero" onclick="pressKey('0')">0</div>
+    <div class="key backspace" onclick="pressBackspace()">⌫</div>
+  </div>
+
+  <div class="error-msg" id="error-msg"></div>
+
+  <div class="hint">Підказка: важлива дата 🗓</div>
+</div>
+
+<script>
+const CORRECT_PIN = "23102019";
+let current = "";
+
+function pressKey(digit) {
+  if (current.length >= CORRECT_PIN.length) return;
+  current += digit;
+  updateDisplay();
+
+  if (current.length === CORRECT_PIN.length) {
+    setTimeout(checkPin, 300);
+  }
+}
+
+function pressBackspace() {
+  current = current.slice(0, -1);
+  updateDisplay();
+  document.getElementById('error-msg').textContent = '';
+}
+
+function updateDisplay() {
+  for (let i = 0; i < CORRECT_PIN.length; i++) {
+    const dot = document.getElementById('d' + i);
+    dot.classList.toggle('filled', i < current.length);
+    dot.classList.remove('error');
+  }
+}
+
+function checkPin() {
+  if (current === CORRECT_PIN) {
+    // Mark session as authenticated
+    sessionStorage.setItem('alina-auth', '1');
+    // Smooth transition
+    document.querySelector('.card').style.animation = 'popIn 0.3s ease reverse both';
+    setTimeout(() => {
+      window.location.href = 'roadmap.html';
+    }, 280);
+  } else {
+    // Show error
+    document.getElementById('error-msg').textContent = 'Невірний код, спробуй ще раз';
+    for (let i = 0; i < CORRECT_PIN.length; i++) {
+      const dot = document.getElementById('d' + i);
+      dot.classList.add('error');
+      dot.classList.remove('filled');
+    }
+    setTimeout(() => {
+      current = "";
+      updateDisplay();
+    }, 700);
+  }
+}
+
+// Keyboard support
+document.addEventListener('keydown', (e) => {
+  if (e.key >= '0' && e.key <= '9') pressKey(e.key);
+  if (e.key === 'Backspace') pressBackspace();
+  if (e.key === 'Enter' && current.length === CORRECT_PIN.length) checkPin();
+});
+
+// If already authenticated this session, go straight to roadmap
+if (sessionStorage.getItem('alina-auth') === '1') {
+  window.location.href = 'roadmap.html';
+}
+</script>
+
+</body>
+</html>

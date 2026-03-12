@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Для Аліни 💛</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Nunito:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 100%; height: 100%; overflow: hidden; }
+body {
+  font-family: 'Nunito', sans-serif;
+  background: #120a04;
+  color: #f5ebe0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100%;
+  position: relative;
+}
+.bg {
+  position: fixed; inset: 0; pointer-events: none; z-index: 0;
+  background:
+    radial-gradient(ellipse 70% 55% at 10% 90%, rgba(160,65,15,0.38) 0%, transparent 55%),
+    radial-gradient(ellipse 55% 65% at 90% 10%, rgba(70,35,110,0.22) 0%, transparent 55%);
+}
+.stars { position: fixed; inset: 0; pointer-events: none; z-index: 1; }
+.star { position: absolute; border-radius: 50%; background: #fff; animation: twinkle ease-in-out infinite; }
+@keyframes twinkle { 0%,100%{opacity:0.08;} 50%{opacity:0.75;} }
+.particle {
+  position: fixed; bottom: -6px; border-radius: 50%;
+  background: rgba(212,168,67,0.55);
+  animation: rise linear infinite; pointer-events: none; z-index: 2;
+}
+@keyframes rise {
+  0%  { transform: translateY(0) translateX(0) scale(0.4); opacity: 0; }
+  8%  { opacity: 1; }
+  92% { opacity: 0.3; }
+  100%{ transform: translateY(-100vh) translateX(var(--dx)) scale(1.4); opacity: 0; }
+}
+.card {
+  position: relative; z-index: 10; text-align: center;
+  width: min(480px, calc(100vw - 32px));
+  padding: clamp(0px,2vh,12px) 20px;
+  animation: arrive 1s cubic-bezier(0.22,1,0.36,1) both;
+}
+@keyframes arrive {
+  from { opacity:0; transform:translateY(22px) scale(0.97); }
+  to   { opacity:1; transform:translateY(0)    scale(1);    }
+}
+.icon {
+  font-size: clamp(34px,7vw,50px); line-height:1;
+  margin-bottom: clamp(6px,1.5vh,12px); display: block;
+  animation: pulse 2.6s ease-in-out infinite;
+}
+@keyframes pulse {
+  0%,100%{ transform:scale(1)    rotate(-2deg); }
+  50%    { transform:scale(1.07) rotate(2deg);  }
+}
+.label {
+  font-size: 10px; letter-spacing: 0.28em; text-transform: uppercase;
+  color: rgba(212,168,67,0.55); font-weight: 700;
+  margin-bottom: clamp(10px,1.8vh,16px);
+}
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(38px,9vw,64px); font-weight:700; line-height:1.05;
+  margin-bottom: clamp(10px,1.8vh,18px);
+  background: linear-gradient(140deg,#f5ebe0 25%,#d4a843 75%);
+  -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+}
+.line {
+  width:44px; height:1.5px;
+  background: linear-gradient(90deg,transparent,#d4a843 50%,transparent);
+  margin: 0 auto clamp(12px,2vh,20px);
+}
+.msg {
+  font-size: clamp(14px,3.2vw,16px); line-height:1.8;
+  color: rgba(245,235,224,0.68); font-weight:400;
+  margin-bottom: clamp(6px,1.2vh,12px);
+}
+.msg em { font-style:normal; font-weight:700; color:rgba(245,235,224,0.92); }
+.sig {
+  font-family: 'Playfair Display', serif; font-style:italic;
+  font-size: clamp(16px,3.5vw,20px); color: rgba(212,168,67,0.75);
+  margin-bottom: clamp(16px,3vh,28px);
+}
+.btn {
+  display: inline-flex; align-items:center; gap:9px;
+  background: linear-gradient(135deg,#c8622a,#a04a18);
+  color:#fff; text-decoration:none;
+  padding: clamp(11px,1.8vh,14px) clamp(28px,6vw,40px);
+  border-radius:50px; font-family:'Nunito',sans-serif;
+  font-size: clamp(13px,2.8vw,15px); font-weight:700; letter-spacing:0.03em;
+  box-shadow: 0 4px 22px rgba(200,98,42,0.38);
+  transition: transform 0.25s, box-shadow 0.25s, background 0.25s;
+}
+.btn:hover { transform:translateY(-2px); box-shadow:0 8px 30px rgba(200,98,42,0.52); background:linear-gradient(135deg,#d87036,#b85220); }
+.btn:active { transform:translateY(0); }
+.arrow { font-size:clamp(15px,3vw,18px); transition:transform 0.25s; }
+.btn:hover .arrow { transform:translateX(4px); }
+.foot {
+  position:fixed; bottom:clamp(10px,2vh,18px); left:0; right:0;
+  text-align:center; font-size:12px; color:rgba(255,255,255,0.18); z-index:10; letter-spacing:0.06em;
+}
+.heart { display:inline-block; color:#e05a5a; animation:hb 1.5s ease-in-out infinite; }
+@keyframes hb { 0%,100%{transform:scale(1);} 14%{transform:scale(1.22);} 28%{transform:scale(1);} 42%{transform:scale(1.16);} 56%{transform:scale(1);} }
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+<div class="stars" id="stars"></div>
+<div id="particles"></div>
+
+<div class="card">
+  <span class="icon">💌</span>
+  <div class="label">Спеціально для тебе</div>
+
+  <h1>Аліно,<br>настав час</h1>
+
+  <div class="line"></div>
+
+  <p class="msg">
+    Ти вже давно <em>готова</em>.<br>
+    Тебе просто ще ніхто не запитав<br>правильним чином — і в правильному місці.
+  </p>
+
+  <p class="msg">
+    Цей план — твоя карта.<br>
+    Іди нею крок за кроком,<br>
+    і фінал <em>вже написаний</em> на твою користь.
+  </p>
+
+  <div class="sig">З вірою в тебе 💛</div>
+
+  <a href="login.html" class="btn">
+    Відкрити мій план
+    <span class="arrow">→</span>
+  </a>
+</div>
+
+<div class="foot">зроблено з <span class="heart">♥</span></div>
+
+<script>
+const starsEl = document.getElementById('stars');
+for (let i = 0; i < 70; i++) {
+  const s = document.createElement('div');
+  s.className = 'star';
+  const sz = Math.random() > 0.82 ? 2 : 1;
+  s.style.cssText = `width:${sz}px;height:${sz}px;left:${Math.random()*100}%;top:${Math.random()*100}%;animation-duration:${2.5+Math.random()*4}s;animation-delay:${Math.random()*5}s`;
+  starsEl.appendChild(s);
+}
+const partEl = document.getElementById('particles');
+for (let i = 0; i < 18; i++) {
+  const p = document.createElement('div');
+  p.className = 'particle';
+  const sz = 1.5 + Math.random() * 2.5;
+  p.style.cssText = `left:${Math.random()*100}%;width:${sz}px;height:${sz}px;--dx:${-50+Math.random()*100}px;animation-duration:${7+Math.random()*9}s;animation-delay:${Math.random()*9}s`;
+  partEl.appendChild(p);
+}
+</script>
+</body>
+</html>

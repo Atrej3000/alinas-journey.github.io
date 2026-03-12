@@ -1,0 +1,1531 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Аліна → INGO PM $2000+ ✨</title>
+
+<!-- Firebase SDK (module version matching your project) -->
+<script type="module" src="firebase-init.js"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Nunito:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --cream: #fdf8f0;
+  --warm: #fff9f0;
+  --border: #e8ddd0;
+  --text: #2d2420;
+  --muted: #8a7060;
+  --accent: #c8622a;
+  --accent2: #3d7a5c;
+  --accent3: #4a6fa5;
+  --accent4: #8b4ca8;
+  --gold: #d4a843;
+  --soft-red: #e05a5a;
+  --stage1-bg: #fff3ec;
+  --stage1-border: #f5c4a0;
+  --stage2-bg: #ecf5f0;
+  --stage2-border: #a0d4b8;
+  --stage3-bg: #ecf0f8;
+  --stage3-border: #a0b8e0;
+  --stage4-bg: #f5ecf8;
+  --stage4-border: #c8a0d4;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'Nunito', sans-serif;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ===== HERO ===== */
+.hero {
+  background: linear-gradient(135deg, #2d1a0e 0%, #4a2c1a 40%, #2d3a1a 100%);
+  padding: 60px 32px 80px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.03'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.hero-emoji {
+  font-size: 48px;
+  margin-bottom: 16px;
+  animation: float 3s ease-in-out infinite;
+  display: block;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+
+.hero-name {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: 18px;
+  color: rgba(255,255,255,0.5);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(28px, 5vw, 46px);
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+.hero-title span {
+  color: var(--gold);
+}
+
+.hero-sub {
+  font-size: 15px;
+  color: rgba(255,255,255,0.55);
+  max-width: 500px;
+  margin: 0 auto 28px;
+  line-height: 1.7;
+}
+
+.hero-progress-wrap {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+.hero-progress-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: rgba(255,255,255,0.45);
+  margin-bottom: 8px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.hero-bar {
+  height: 8px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.hero-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gold), #f5c842);
+  border-radius: 4px;
+  width: 0;
+  transition: width 1.5s ease;
+}
+
+/* ===== STICKY HEADER ===== */
+.sticky-bar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(253,248,240,0.97);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  padding: 10px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.sticky-count {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 600;
+}
+
+.sticky-count strong {
+  color: var(--accent2);
+}
+
+.sticky-progress {
+  flex: 1;
+  min-width: 120px;
+  height: 5px;
+  background: var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.sticky-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  border-radius: 3px;
+  transition: width 0.3s;
+  width: 0;
+}
+
+.sticky-celebrate {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent2);
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+/* ===== MAIN ===== */
+.main {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 20px 80px;
+}
+
+/* ===== STAGE ===== */
+.stage {
+  margin-bottom: 36px;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+  border: 1px solid var(--border);
+}
+
+.stage-header {
+  padding: 22px 28px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  cursor: pointer;
+  user-select: none;
+  transition: background 0.2s;
+}
+
+.stage-header:hover { filter: brightness(0.97); }
+
+.stage-num-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+  flex-shrink: 0;
+  color: white;
+}
+
+.stage-meta {
+  flex: 1;
+}
+
+.stage-label {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  opacity: 0.55;
+  margin-bottom: 2px;
+}
+
+.stage-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.stage-check-count {
+  font-size: 13px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.5);
+  flex-shrink: 0;
+}
+
+.stage-chevron {
+  font-size: 18px;
+  transition: transform 0.3s;
+  flex-shrink: 0;
+  opacity: 0.4;
+}
+
+.stage.collapsed .stage-chevron { transform: rotate(-90deg); }
+.stage.collapsed .stage-content { display: none; }
+
+.stage-content {
+  background: white;
+  padding: 8px 0 16px;
+}
+
+/* ===== CATEGORY SECTION ===== */
+.cat-section {
+  padding: 16px 28px 4px;
+}
+
+.cat-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+/* ===== CHECKLIST ITEM ===== */
+.item {
+  display: flex;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid #f5f0ea;
+  transition: background 0.15s;
+  border-radius: 8px;
+  padding: 10px 8px;
+  margin: 0 -8px;
+}
+
+.item:hover { background: #fdf8f0; }
+.item.done { opacity: 0.6; }
+.item.done .item-name { text-decoration: line-through; text-decoration-color: #aaa; }
+
+.checkbox-wrap {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 2px solid var(--border);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+  font-size: 13px;
+  background: white;
+  user-select: none;
+}
+
+.checkbox:hover { border-color: var(--accent2); transform: scale(1.1); }
+.checkbox.checked {
+  background: var(--accent2);
+  border-color: var(--accent2);
+  color: white;
+  transform: scale(1.05);
+}
+
+.item-body { flex: 1; min-width: 0; }
+
+.item-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.item-name {
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  flex: 1;
+  min-width: 160px;
+}
+
+.badge {
+  font-size: 10px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  flex-shrink: 0;
+  margin-top: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge-must { background: #fde8e8; color: #c0392b; }
+.badge-have { background: #e8f8ee; color: #27ae60; }
+.badge-bonus { background: #fef5e0; color: #c8841a; }
+
+.item-desc {
+  font-size: 13px;
+  color: var(--muted);
+  margin-top: 4px;
+  line-height: 1.6;
+}
+
+/* ===== RESOURCES ===== */
+.resources {
+  margin-top: 8px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.resource {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 20px;
+  text-decoration: none;
+  transition: all 0.2s;
+  border: 1px solid transparent;
+}
+
+.resource:hover { transform: translateY(-1px); box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+
+.res-video { background: #fff0f0; color: #c0392b; border-color: #f5c0c0; }
+.res-podcast { background: #f0f0ff; color: #5b3ea6; border-color: #c0b8f0; }
+.res-book { background: #fff8e8; color: #a06020; border-color: #e8d090; }
+.res-course { background: #e8f8ee; color: #1a7a40; border-color: #90d8a8; }
+.res-tool { background: #e8f4ff; color: #1a5a9a; border-color: #90c8f0; }
+.res-free { background: #f0f8e8; color: #3a7a20; border-color: #a8d878; }
+
+/* ===== ALINA NOTE ===== */
+.alina-note {
+  margin: 16px 28px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: #e8f8ee;
+  border: 1px solid #90d8a8;
+  font-size: 13px;
+  color: #1a5a30;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  line-height: 1.6;
+}
+
+.alina-note-icon { font-size: 18px; flex-shrink: 0; }
+
+/* ===== MOTIVATIONAL QUOTE ===== */
+.moto-card {
+  background: linear-gradient(135deg, #2d1a0e, #3a2a4a);
+  border-radius: 20px;
+  padding: 32px;
+  margin: 32px 0;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.15);
+  position: relative;
+  overflow: hidden;
+}
+
+.moto-card::before {
+  content: '"';
+  position: absolute;
+  top: -20px;
+  left: 20px;
+  font-size: 160px;
+  font-family: 'Playfair Display', serif;
+  color: rgba(255,255,255,0.04);
+  line-height: 1;
+}
+
+.moto-text {
+  font-family: 'Playfair Display', serif;
+  font-style: italic;
+  font-size: clamp(17px, 3vw, 22px);
+  color: rgba(255,255,255,0.9);
+  line-height: 1.6;
+  margin-bottom: 12px;
+  position: relative;
+}
+
+.moto-author {
+  font-size: 12px;
+  color: rgba(255,255,255,0.35);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+/* ===== FINISH CARD ===== */
+.finish-card {
+  background: linear-gradient(135deg, #1a3a2a 0%, #2d4a1a 50%, #1a2a3a 100%);
+  border-radius: 24px;
+  padding: 48px 32px;
+  text-align: center;
+  margin: 40px 0;
+  box-shadow: 0 16px 48px rgba(0,0,0,0.2);
+}
+
+.finish-emoji {
+  font-size: 60px;
+  margin-bottom: 20px;
+  display: block;
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.5); opacity: 0; }
+  70% { transform: scale(1.1); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.finish-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(24px, 4vw, 36px);
+  font-weight: 700;
+  color: white;
+  margin-bottom: 12px;
+}
+
+.finish-title span { color: var(--gold); }
+
+.finish-sub {
+  font-size: 15px;
+  color: rgba(255,255,255,0.6);
+  max-width: 480px;
+  margin: 0 auto 24px;
+  line-height: 1.7;
+}
+
+.finish-salary {
+  display: inline-block;
+  background: var(--gold);
+  color: #1a1000;
+  font-size: 32px;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  padding: 8px 32px;
+  border-radius: 50px;
+  margin: 8px 0;
+}
+
+/* ===== TIMELINE ===== */
+.timeline {
+  background: white;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  padding: 28px;
+  margin: 32px 0;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+}
+
+.timeline-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 24px;
+  color: var(--text);
+}
+
+.tl-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.tl-step {
+  display: flex;
+  gap: 16px;
+  position: relative;
+}
+
+.tl-step:not(:last-child) .tl-line {
+  position: absolute;
+  left: 17px;
+  top: 38px;
+  bottom: -8px;
+  width: 2px;
+  background: var(--border);
+}
+
+.tl-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+  z-index: 1;
+  margin-top: 2px;
+}
+
+.tl-body {
+  padding-bottom: 28px;
+  flex: 1;
+}
+
+.tl-month {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+  margin-bottom: 2px;
+}
+
+.tl-task {
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.tl-detail {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ===== STAGE COLORS ===== */
+.s1 .stage-header { background: var(--stage1-bg); border-bottom: 1px solid var(--stage1-border); }
+.s1 .stage-num-badge { background: linear-gradient(135deg, #e07030, #c8622a); }
+.s1 .stage-label, .s1 .stage-title { color: #7a3010; }
+
+.s2 .stage-header { background: var(--stage2-bg); border-bottom: 1px solid var(--stage2-border); }
+.s2 .stage-num-badge { background: linear-gradient(135deg, #3a8a60, #2d7a50); }
+.s2 .stage-label, .s2 .stage-title { color: #1a4a30; }
+
+.s3 .stage-header { background: var(--stage3-bg); border-bottom: 1px solid var(--stage3-border); }
+.s3 .stage-num-badge { background: linear-gradient(135deg, #4a7abf, #3d6aaf); }
+.s3 .stage-label, .s3 .stage-title { color: #1a3a6a; }
+
+.s4 .stage-header { background: var(--stage4-bg); border-bottom: 1px solid var(--stage4-border); }
+.s4 .stage-num-badge { background: linear-gradient(135deg, #9b59b6, #8b4ca8); }
+.s4 .stage-label, .s4 .stage-title { color: #4a1a6a; }
+
+/* ===== CONFETTI ===== */
+.confetti-piece {
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  opacity: 0;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+@media (max-width: 600px) {
+  .hero { padding: 40px 16px 60px; }
+  .main { padding: 24px 12px 60px; }
+  .stage-header { padding: 16px 18px; }
+  .cat-section { padding: 12px 18px 4px; }
+  .alina-note { margin: 12px 18px; }
+  .moto-card { padding: 24px 20px; }
+  .stage-title { font-size: 17px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<div class="hero">
+  <span class="hero-emoji">🌟</span>
+  <div class="hero-name">Особистий роадмап</div>
+  <h1 class="hero-title">Аліна Серга<br><span>→ INGO Project Manager</span></h1>
+  <p class="hero-sub">У тебе вже є все найголовніше — досвід, розум та серце. Цей план покаже як перекласти те що ти маєш мовою міжнародних організацій.</p>
+  <div class="hero-progress-wrap">
+    <div class="hero-progress-label">
+      <span>Прогрес до офферу</span>
+      <span id="hero-pct">0%</span>
+    </div>
+    <div class="hero-bar">
+      <div class="hero-bar-fill" id="hero-fill"></div>
+    </div>
+  </div>
+</div>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar">
+  <span class="sticky-count">Виконано: <strong id="done-count">0</strong> / <span id="total-count">0</span> кроків</span>
+  <div class="sticky-progress"><div class="sticky-fill" id="sticky-fill"></div></div>
+  <span class="sticky-celebrate" id="celebrate-msg">🎉 Вітаємо!</span>
+  <span id="sync-badge" style="font-size:11px;font-weight:600;color:#64748b;margin-left:4px;transition:color 0.3s;flex-shrink:0"></span>
+  <a href="index.html" title="На головну" style="font-size:18px;text-decoration:none;margin-left:4px;opacity:0.35;transition:opacity 0.2s;flex-shrink:0" onmouseover="this.style.opacity=1" onmouseout="this.style.opacity=0.35">🏠</a>
+</div>
+
+<div class="main">
+
+  <!-- МОТИВАЦІЙНА ЦИТАТА -->
+  <div class="moto-card">
+    <div class="moto-text">Твій досвід у Верховній Раді, USAID та EU-програмах — це не «держсектор». Це саме те, що міжнародні організації шукають роками і не можуть знайти.</div>
+    <div class="moto-author">Пам'ятай це щоразу, коли сумніваєшся ✨</div>
+  </div>
+
+  <!-- STAGE 1 -->
+  <div class="stage s1" id="stage1">
+    <div class="stage-header" onclick="toggleStage('stage1')">
+      <div class="stage-num-badge">1</div>
+      <div class="stage-meta">
+        <div class="stage-label">Місяці 1–2 · Фундамент</div>
+        <div class="stage-title">Міжнародні методології</div>
+      </div>
+      <div class="stage-check-count" id="cnt1">0/9</div>
+      <div class="stage-chevron">▼</div>
+    </div>
+    <div class="stage-content">
+
+      <div class="alina-note">
+        <div class="alina-note-icon">💡</div>
+        <div>Аліно, у тебе вже є база з USAID RADA та NGO. Ці методології — просто <strong>«мова»</strong>, якою говорять у міжнародних організаціях. Вивчивши її, твій досвід заграє зовсім інакше на співбесідах.</div>
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">📐 Логічне планування проектів</div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Вивчити LFA — Логіко-структурний підхід</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Логфрейм — основа 95% EU та USAID проектів. Це таблиця з цілями, результатами та індикаторами. Після вивчення ти читатимеш будь-який грант як книгу. ≈ 3 години</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=LFA+logframe+tutorial" target="_blank">▶ YouTube: LFA tutorial</a>
+              <a class="resource res-free" href="https://www.norad.no/en/toolspublications/publications/2022/the-logical-framework-approach/" target="_blank">📄 NORAD Handbook (безкоштовно)</a>
+              <a class="resource res-course" href="https://www.coursera.org/learn/project-management-international-development" target="_blank">🎓 Coursera: Intl Development PM</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Опанувати Theory of Change (ToC)</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Як пояснити «чому наш проект змінить світ» — від активностей до реального впливу. Потрібно для написання будь-якого proposal. ≈ 2 години</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=theory+of+change+explained+NGO" target="_blank">▶ Theory of Change explained</a>
+              <a class="resource res-free" href="https://www.theoryofchange.org/what-is-theory-of-change/" target="_blank">📄 ToC online guide (free)</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Зрозуміти PCM — Project Cycle Management</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">EU-стандарт керування проектами: від ідеї до оцінки. Ти фактично вже це робила в USAID RADA — просто не знала як це називається. ≈ 4 години</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://ec.europa.eu/international-partnerships/system/files/methodology-aid-delivery-methods-project-cycle-management_en.pdf" target="_blank">📄 EU PCM Guidelines (офіційно)</a>
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=EU+project+cycle+management+tutorial" target="_blank">▶ PCM відео-урок</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">RBM — Results-Based Management (UNDP/UN підхід)</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Outputs → Outcomes → Impact. Трохи відрізняється від EU, але те саме по суті. ≈ 2 години</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.undp.org/publications/results-based-management-handbook" target="_blank">📄 UNDP RBM Handbook</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">📊 MEAL — Моніторинг та Оцінка</div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Пройти курс MEAL DPro (Monitoring, Evaluation, Accountability & Learning)</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Це золотий стандарт INGO. Безкоштовний онлайн курс від DCHI. Займає ≈ 2–3 тижні по 1 годині на день. Після нього — сертифікат і повне розуміння M&E.</div>
+            <div class="resources">
+              <a class="resource res-course" href="https://www.mealdpro.org/" target="_blank">🎓 MEAL DPro (безкоштовно!)</a>
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=MEAL+framework+NGO+monitoring+evaluation" target="_blank">▶ MEAL overview відео</a>
+              <a class="resource res-book" href="https://www.amazon.com/Monitoring-Evaluation-Development-Practice/dp/1853396354" target="_blank">📚 Книга: M&E in Development</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Agile + Scrum у контексті INGO</div>
+              <span class="badge badge-have">Вже є ✓</span>
+            </div>
+            <div class="item-desc">Ти вже маєш Agile. Просто зроби короткий пост у LinkedIn: «Як я застосовую Agile в governance проектах» — це одразу виділить тебе. ≈ 1 година</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=agile+NGO+humanitarian+projects" target="_blank">▶ Agile в гуманітарних проектах</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">🌍 Наскрізні теми (Cross-cutting Issues)</div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">GESI — Gender Equality & Social Inclusion</div>
+              <span class="badge badge-have">Вже є ✓</span>
+            </div>
+            <div class="item-desc">У тебе вже є сертифікат «Gender Equality for Democracy» (грудень 2024)! Це реальна конкурентна перевага. Додай у CV та LinkedIn окремо.</div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Do No Harm / Conflict Sensitivity</div>
+              <span class="badge badge-bonus">Бонус</span>
+            </div>
+            <div class="item-desc">Особливо важливо для воєнного контексту. Безкоштовний онлайн курс від CDA. Займає ~3 години та дуже підніме тебе в очах INGO рекрутерів. ≈ 3 години</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.cdacollaborative.org/learn/" target="_blank">📄 CDA Collaborative (безкоштовно)</a>
+              <a class="resource res-course" href="https://kayaconnect.org/course/info.php?id=1042" target="_blank">🎓 Do No Harm онлайн курс</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="1">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Capacity Building — оформити як компетенцію</div>
+              <span class="badge badge-bonus">Твоя перевага</span>
+            </div>
+            <div class="item-desc">Ти навчала парламентські комітети! Переформулюй це як «Capacity Building» у CV — це окрема high-demand навичка у будь-якому INGO. ≈ 1 година на переформулювання</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 2 -->
+  <div class="stage s2" id="stage2">
+    <div class="stage-header" onclick="toggleStage('stage2')">
+      <div class="stage-num-badge">2</div>
+      <div class="stage-meta">
+        <div class="stage-label">Місяці 2–3 · Інструменти</div>
+        <div class="stage-title">Правила донорів та PM-інструменти</div>
+      </div>
+      <div class="stage-check-count" id="cnt2">0/8</div>
+      <div class="stage-chevron">▼</div>
+    </div>
+    <div class="stage-content">
+
+      <div class="alina-note">
+        <div class="alina-note-icon">💡</div>
+        <div>Ти вже маєш Excel Expert, Google Workspace та Canva. Тут головне — додати <strong>INGO-специфічні правила</strong> (як витрачати гроші донора) та 1–2 нові інструменти.</div>
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">📋 Compliance — Правила донорів</div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">EU PRAG — Practical Guide (закупівлі та фінанси)</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Правила як витрачати гроші ЄС. Не треба знати напам'ять — треба розуміти структуру і знати де шукати. Прочитай секції про procurement та reporting. ≈ 4 години</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://ec.europa.eu/international-partnerships/resources-and-evaluation/resources/practical-guide-contract-procedures-eu-external-actions-prag_en" target="_blank">📄 PRAG офіційно (EU)</a>
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=EU+PRAG+procurement+guide+NGO" target="_blank">▶ PRAG explained YouTube</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">USAID ADS — Automated Directives System</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Правила USAID. У тебе вже є досвід USAID RADA — тепер «офіційно оформи» це розуміння. Фокус на ADS 303 (grants) та ADS 201 (project design). ≈ 3 години</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.usaid.gov/ads" target="_blank">📄 USAID ADS (офіційно)</a>
+              <a class="resource res-course" href="https://www.kdid.org/learning/moodle-courses" target="_blank">🎓 KDID: USAID compliance курси</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Написати тренувальний Proposal / Concept Note</div>
+              <span class="badge badge-must">Практика</span>
+            </div>
+            <div class="item-desc">Вигадай уявний проект «Підтримка парламентських комітетів в Україні» і напиши concept note 2–3 сторінки. Це тестове завдання на реальних співбесідах — пройди його зараз!</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.bond.org.uk/resources/proposal-writing/" target="_blank">📄 BOND: Proposal Writing Guide</a>
+              <a class="resource res-book" href="https://www.amazon.com/Proposal-Writing-Social-Service-Professionals/dp/1506361471" target="_blank">📚 Книга: Proposal Writing</a>
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=how+to+write+NGO+concept+note+EU" target="_blank">▶ Concept Note відео-урок</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">🛠 PM-інструменти (нові для тебе)</div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Asana — зареєструватись і пройти onboarding</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Безкоштовна для НКО. Найпопулярніший інструмент в INGO. Створи пробний проект, додай завдання, зроби скріншот для CV. Займає ≈ 2–3 години.</div>
+            <div class="resources">
+              <a class="resource res-tool" href="https://asana.com/nonprofit" target="_blank">🔧 Asana for Nonprofits (безкоштовно)</a>
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=asana+tutorial+for+beginners+2024" target="_blank">▶ Asana для початківців</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Miro — онлайн-дошка для воркшопів</div>
+              <span class="badge badge-must">Ключове</span>
+            </div>
+            <div class="item-desc">Для онлайн фасилітації, stakeholder mapping, малювання логфреймів разом з командою. Безкоштовний план достатній. ≈ 2 години.</div>
+            <div class="resources">
+              <a class="resource res-tool" href="https://miro.com/" target="_blank">🔧 Miro (безкоштовно)</a>
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=miro+board+tutorial+workshop+facilitation" target="_blank">▶ Miro для фасилітації</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Excel — INGO Budget Templates</div>
+              <span class="badge badge-have">Вже є ✓</span>
+            </div>
+            <div class="item-desc">Ти вже маєш Advanced Excel! Просто завантаж реальний EU/USAID budget template і попрацюй з ним. ≈ 1 година.</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.interaction.org/resources/budget-templates/" target="_blank">📄 InterAction: Budget Templates</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Підкасти для INGO-контексту — почати слухати</div>
+              <span class="badge badge-bonus">Натхнення</span>
+            </div>
+            <div class="item-desc">Поки йдеш, їдеш, готуєш — слухай. Це найшвидший спосіб «ввійти» в INGO-культуру та словниковий запас.</div>
+            <div class="resources">
+              <a class="resource res-podcast" href="https://open.spotify.com/show/0mGMIxLM7KFQhbJLHjLSdP" target="_blank">🎧 Spotify: Aid Works Podcast</a>
+              <a class="resource res-podcast" href="https://open.spotify.com/show/1YxEKrVxh5F8s0YHpHhHwf" target="_blank">🎧 Spotify: Development Reimagined</a>
+              <a class="resource res-podcast" href="https://open.spotify.com/show/6scLBCRuCNUAJJMRSdnH4T" target="_blank">🎧 Spotify: Future of Good</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="2">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">📚 Прочитати одну книгу по INGO PM</div>
+              <span class="badge badge-bonus">Глибина</span>
+            </div>
+            <div class="item-desc">Не обов'язково всю — ключові розділи. Обери одну з двох нижче.</div>
+            <div class="resources">
+              <a class="resource res-book" href="https://www.amazon.com/Project-Management-Non-Profit-Organizations-Edition/dp/0814420745" target="_blank">📚 PM for Nonprofits (Wyngaard)</a>
+              <a class="resource res-book" href="https://www.amazon.com/Effective-Project-Management-International-Development/dp/1565491017" target="_blank">📚 Effective PM in Development</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 3 -->
+  <div class="stage s3" id="stage3">
+    <div class="stage-header" onclick="toggleStage('stage3')">
+      <div class="stage-num-badge">3</div>
+      <div class="stage-meta">
+        <div class="stage-label">Місяці 3–4 · Упаковка</div>
+        <div class="stage-title">Перепакування досвіду та особистий бренд</div>
+      </div>
+      <div class="stage-check-count" id="cnt3">0/8</div>
+      <div class="stage-chevron">▼</div>
+    </div>
+    <div class="stage-content">
+
+      <div class="alina-note">
+        <div class="alina-note-icon">💛</div>
+        <div>Аліно, це, можливо, найважливіший етап. Твій досвід унікальний — але рекрутери INGO бачать CV 30 секунд. Тут ми «перекладаємо» все що ти робила на їхню мову.</div>
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">📄 CV — Трансформація на мову Impact</div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Переписати кожен bullet CV мовою результатів</div>
+              <span class="badge badge-must">Критично</span>
+            </div>
+            <div class="item-desc">
+              Формула: <strong>Дія + Що зробила + Для кого + Результат у числах</strong><br>
+              ❌ «Готувала аналітичні довідки»<br>
+              ✅ «Produced 50+ policy briefs informing Committee decisions affecting $2B+ state budget allocations»<br><br>
+              У тебе є УСІ цифри — просто порахуй скільки законів, скільки комітетів, скільки регіонів, скільки бюджетних статей.
+            </div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=INGO+NGO+CV+resume+tips+international+development" target="_blank">▶ CV для INGO: відео</a>
+              <a class="resource res-free" href="https://www.devex.com/careers/career-resources/cv-templates" target="_blank">📄 Devex: INGO CV templates</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Виділити міжнародний досвід окремим блоком</div>
+              <span class="badge badge-must">Критично</span>
+            </div>
+            <div class="item-desc">USAID RADA Program, EU4PAR 2, SIGMA, IFES, Swiss-Ukrainian EGAP, Open World (USA) — це має бути першим що бачить рекрутер. Зроби окремий блок «International Collaboration».</div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Написати Cover Letter шаблон для INGO</div>
+              <span class="badge badge-must">Критично</span>
+            </div>
+            <div class="item-desc">Структура: 1) Чому саме ця організація 2) Твій ключовий досвід що відповідає 3) Що ти принесеш. Зроби базовий шаблон і адаптуй під кожну вакансію. ≈ 2 години</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=cover+letter+international+development+NGO" target="_blank">▶ Cover Letter для INGO</a>
+              <a class="resource res-free" href="https://www.bond.org.uk/resources/job-applications/" target="_blank">📄 BOND: Job Application Tips</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">💼 LinkedIn — Англомовний профіль</div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Headline з ключовими словами для INGO</div>
+              <span class="badge badge-must">Критично</span>
+            </div>
+            <div class="item-desc">Приклад: <em>«Parliamentary Governance Specialist | Project Manager | USAID · EU · UN | Ukraine Democratic Reform»</em><br>Саме по цих словах тебе знайдуть рекрутери. ≈ 30 хвилин</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=linkedin+headline+international+development+NGO+jobs" target="_blank">▶ LinkedIn Headline для INGO</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">About section — 3–4 речення impact-мовою</div>
+              <span class="badge badge-must">Критично</span>
+            </div>
+            <div class="item-desc">Хто ти + з ким працювала + що результат + куди прямуєш. Написати English версію. ≈ 1 година</div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Попросити 2–3 рекомендації від міжнародних колег</div>
+              <span class="badge badge-bonus">Золото</span>
+            </div>
+            <div class="item-desc">Рекомендація від людини з USAID RADA, EU4PAR або SIGMA на LinkedIn — це те, що закриває будь-які сумніви рекрутера. Напиши їм — ти маєш з ким!</div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Написати 1 пост або статтю LinkedIn</div>
+              <span class="badge badge-bonus">Видимість</span>
+            </div>
+            <div class="item-desc">Тема: «Що я дізналась про парламентську реформу після 9 років у Верховній Раді». Англійською. Це покаже думку лідера і зробить тебе видимою для INGO-спільноти. ≈ 2 години</div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="3">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">English — підтягнути INGO-словниковий запас</div>
+              <span class="badge badge-bonus">Підтримка</span>
+            </div>
+            <div class="item-desc">Твій B2 достатній. Але 30 хвилин на день слухання INGO подкастів або читання DevEx — і через місяць ти говоритимеш «як свій».</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.devex.com/" target="_blank">📰 Devex: читати щодня</a>
+              <a class="resource res-podcast" href="https://open.spotify.com/show/0mGMIxLM7KFQhbJLHjLSdP" target="_blank">🎧 Aid Works Podcast</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- STAGE 4 -->
+  <div class="stage s4" id="stage4">
+    <div class="stage-header" onclick="toggleStage('stage4')">
+      <div class="stage-num-badge">4</div>
+      <div class="stage-meta">
+        <div class="stage-label">Місяці 5–9 · Пошук</div>
+        <div class="stage-title">Активний пошук та отримання офферу</div>
+      </div>
+      <div class="stage-check-count" id="cnt4">0/9</div>
+      <div class="stage-chevron">▼</div>
+    </div>
+    <div class="stage-content">
+
+      <div class="alina-note">
+        <div class="alina-note-icon">🚀</div>
+        <div>Аліно, коли доберешся сюди — ти вже <strong>готова</strong>. Тут просто системний пошук і підготовка до конкретних кроків відбору. Оффер — питання часу.</div>
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">🎯 Де шукати вакансії</div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Налаштувати alerts на ReliefWeb + DevEx</div>
+              <span class="badge badge-must">Щодня</span>
+            </div>
+            <div class="item-desc">ReliefWeb — головна платформа INGO вакансій. DevEx — для більших організацій. Налаштуй email alerts: «Project Manager» + «Ukraine» + «Governance». Щодня 10 хвилин.</div>
+            <div class="resources">
+              <a class="resource res-tool" href="https://reliefweb.int/jobs" target="_blank">🔧 ReliefWeb Jobs</a>
+              <a class="resource res-tool" href="https://www.devex.com/jobs/search" target="_blank">🔧 DevEx Jobs</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">LinkedIn Jobs — alerts по INGO в Україні</div>
+              <span class="badge badge-must">Щодня</span>
+            </div>
+            <div class="item-desc">Filter: «Project Manager» + Ukraine + USAID або EU або UNDP. Також підпишись на сторінки: Chemonics, DAI Global, NDI, IRI, UNDP Ukraine, UN Women Ukraine.</div>
+            <div class="resources">
+              <a class="resource res-tool" href="https://www.linkedin.com/jobs/" target="_blank">🔧 LinkedIn Jobs</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Прямий аутріч до 5–7 організацій де вже є зв'язки</div>
+              <span class="badge badge-bonus">Найефективніше</span>
+            </div>
+            <div class="item-desc">Напиши особисто HR або менеджерам з USAID RADA, EU4PAR, SIGMA, EGAP — тим з ким вже працювала. «Я зараз шукаю PM позицію і хотіла б обговорити можливості у вашій організації». Це найшвидший шлях.</div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">💬 Підготовка до інтерв'ю</div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Підготувати 7 STAR-кейсів з власного досвіду</div>
+              <span class="badge badge-must">Критично</span>
+            </div>
+            <div class="item-desc"><strong>S</strong>ituation → <strong>T</strong>ask → <strong>A</strong>ction → <strong>R</strong>esult. Приклади тем: координація стейкхолдерів, вирішення конфлікту, tight deadline, робота з донором, успішний проект, невдача і урок, міжкультурна комунікація.</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=STAR+method+interview+NGO+international+development" target="_blank">▶ STAR метод для INGO інтерв'ю</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Потренувати відповіді англійською вголос</div>
+              <span class="badge badge-must">Практика</span>
+            </div>
+            <div class="item-desc">Запиши себе на відео або потренуйся з другом/чоловіком. Почуватися впевнено англійською на інтерв'ю — це тільки практика. ≈ 3–5 сесій по 30 хвилин</div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Написати тестовий Logframe за 2 години</div>
+              <span class="badge badge-must">Практика</span>
+            </div>
+            <div class="item-desc">Багато INGO дають тестове заповнити логфрейм або написати concept note. Зроби це зараз на уявному проекті — і тестове завдання на реальному інтерв'ю буде легким.</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.fao.org/3/w7295e/w7295e05.htm" target="_blank">📄 Logframe шаблон (FAO)</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="cat-section">
+        <div class="cat-title">💰 Переговори про зарплату $2000+</div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Дізнатись ринкові рейти INGO в Україні</div>
+              <span class="badge badge-bonus">Підготовка</span>
+            </div>
+            <div class="item-desc">Junior PM: $800–1200 · Mid PM: $1500–2500 · Senior PM: $2500–4000. Твій профіль — це Mid-Senior рівень. Цільові позиції: Programme Officer, Governance PM, Parliamentary Specialist — у них $2000+ є нормою.</div>
+            <div class="resources">
+              <a class="resource res-free" href="https://www.devex.com/salary" target="_blank">📄 Devex Salary Calculator</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Підготувати аргументи для переговорів</div>
+              <span class="badge badge-must">Важливо</span>
+            </div>
+            <div class="item-desc">Твої козирі: 9 років VRU + безпосередній USAID RADA досвід + EU4PAR + SIGMA + Master's у European Parliamentary Law + GESI сертифікат + повна готовність до польової роботи. Ти коштуєш $2000+. Знай це.</div>
+            <div class="resources">
+              <a class="resource res-video" href="https://www.youtube.com/results?search_query=salary+negotiation+NGO+international+development" target="_blank">▶ Переговори про ЗП в INGO</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="item" data-stage="4">
+          <div class="checkbox-wrap"><div class="checkbox" onclick="toggleCheck(this)"></div></div>
+          <div class="item-body">
+            <div class="item-top">
+              <div class="item-name">Цільові організації — надіслати 10 заявок</div>
+              <span class="badge badge-must">Дія</span>
+            </div>
+            <div class="item-desc">Chemonics, DAI, Tetra Tech (USAID contractors) · NDI, IRI, NED (democracy/governance) · UNDP Ukraine, UN Women, IOM · GIZ, SDC/EGAP, Helvetas · EU Delegation · IFES. Всі мають офіси в Україні.</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- TIMELINE -->
+  <div class="timeline">
+    <div class="timeline-title">🗓 Твій план на 9 місяців — крок за кроком</div>
+    <div class="tl-steps">
+      <div class="tl-step">
+        <div class="tl-line"></div>
+        <div class="tl-dot" style="background:#fff3ec; font-size:20px">🧠</div>
+        <div class="tl-body">
+          <div class="tl-month">Місяці 1–2</div>
+          <div class="tl-task">Фундамент: LFA, ToC, PCM, MEAL DPro</div>
+          <div class="tl-detail">Щодня по 1 годині. Паралельно слухаєш INGO подкасти. Результат: ти говориш мовою міжнародних організацій.</div>
+        </div>
+      </div>
+      <div class="tl-step">
+        <div class="tl-line"></div>
+        <div class="tl-dot" style="background:#ecf5f0; font-size:20px">🛠</div>
+        <div class="tl-body">
+          <div class="tl-month">Місяці 2–3</div>
+          <div class="tl-task">Інструменти: PRAG, Asana, Miro + перший Concept Note</div>
+          <div class="tl-detail">Пишеш тренувальний proposal. Освоюєш Asana та Miro. USAID compliance — читаєш ключові розділи.</div>
+        </div>
+      </div>
+      <div class="tl-step">
+        <div class="tl-line"></div>
+        <div class="tl-dot" style="background:#ecf0f8; font-size:20px">✍️</div>
+        <div class="tl-body">
+          <div class="tl-month">Місяці 3–4</div>
+          <div class="tl-task">Упаковка: CV, LinkedIn, Cover Letter</div>
+          <div class="tl-detail">Переписуєш CV мовою Impact. Запускаєш LinkedIn англійською. Просиш рекомендації від USAID/EU колег.</div>
+        </div>
+      </div>
+      <div class="tl-step">
+        <div class="tl-line"></div>
+        <div class="tl-dot" style="background:#f5ecf8; font-size:20px">🚀</div>
+        <div class="tl-body">
+          <div class="tl-month">Місяці 5–9</div>
+          <div class="tl-task">Активний пошук → Інтерв'ю → Оффер</div>
+          <div class="tl-detail">ReliefWeb + DevEx щодня. STAR кейси готові. Прямий аутріч до колишніх міжнародних партнерів. Оффер $2000+.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FINISH CARD (hidden until all done) -->
+  <div class="finish-card" id="finish-card" style="display:none">
+    <span class="finish-emoji">🏆</span>
+    <div class="finish-title">Аліно, ти <span>зробила це!</span></div>
+    <p class="finish-sub">Всі кроки виконані. Твій досвід, компетенції та підготовка — тепер все складається в одне ціле. Ти більш ніж готова.</p>
+    <div class="finish-salary">$2000+ / місяць</div>
+    <p style="color:rgba(255,255,255,0.4); font-size:13px; margin-top:16px">Тепер просто надсилай заявки і вір у себе так само, як вірять у тебе люди поряд 💛</p>
+  </div>
+
+</div>
+
+<!-- CONFETTI CONTAINER -->
+<div id="confetti-container"></div>
+
+<script>
+// ============================================================
+//  AUTH GUARD
+// ============================================================
+if (sessionStorage.getItem('alina-auth') !== '1') {
+  window.location.replace('login.html');
+}
+
+// ============================================================
+//  STATE
+// ============================================================
+let totalItems   = 0;
+let checkedItems = 0;
+let pendingSave  = null;
+
+// ============================================================
+//  INIT — waits for firebase-init.js module, falls back to localStorage
+// ============================================================
+async function init() {
+  const checkboxes = document.querySelectorAll('.item[data-stage]');
+  totalItems = checkboxes.length;
+  document.getElementById('total-count').textContent = totalItems;
+  document.getElementById('done-count').textContent  = '…';
+
+  let saved = {};
+  const fb = window.__firebase;
+
+  if (fb) {
+    try {
+      saved = await fb.load();
+      showSyncBadge('synced');
+    } catch (e) {
+      console.warn('Firestore read failed, using localStorage:', e);
+      saved = JSON.parse(localStorage.getItem('alina-roadmap') || '{}');
+      showSyncBadge('local');
+    }
+  } else {
+    saved = JSON.parse(localStorage.getItem('alina-roadmap') || '{}');
+    showSyncBadge('local');
+  }
+
+  document.querySelectorAll('.checkbox').forEach((cb, i) => {
+    if (saved[i]) {
+      cb.classList.add('checked');
+      cb.textContent = '✓';
+      cb.closest('.item').classList.add('done');
+    }
+  });
+
+  recalcChecked();
+  setTimeout(() => {
+    const pct = totalItems > 0 ? (checkedItems / totalItems * 100) : 0;
+    document.getElementById('hero-fill').style.width = pct + '%';
+  }, 300);
+}
+
+// Firebase module fires 'firebase-ready' when loaded; fallback after 3s
+window.addEventListener('firebase-ready', init);
+setTimeout(() => { if (totalItems === 0) init(); }, 3000);
+
+// ============================================================
+//  TOGGLE CHECKBOX
+// ============================================================
+function toggleCheck(cb) {
+  const isChecked = cb.classList.toggle('checked');
+  cb.textContent = isChecked ? '✓' : '';
+  cb.closest('.item').classList.toggle('done', isChecked);
+  recalcChecked();
+  debouncedSave();
+  if (isChecked) sparkle(cb);
+}
+
+// ============================================================
+//  RECALC
+// ============================================================
+function recalcChecked() {
+  checkedItems = document.querySelectorAll('.checkbox.checked').length;
+  updateStageCounts();
+  updateProgress();
+  if (totalItems > 0 && checkedItems === totalItems) showFinish();
+}
+
+// ============================================================
+//  SAVE — debounced, Firestore + localStorage mirror
+// ============================================================
+function debouncedSave() {
+  clearTimeout(pendingSave);
+  showSyncBadge('saving');
+  pendingSave = setTimeout(saveState, 1200);
+}
+
+async function saveState() {
+  const state = {};
+  document.querySelectorAll('.checkbox').forEach((cb, i) => {
+    if (cb.classList.contains('checked')) state[i] = true;
+  });
+
+  localStorage.setItem('alina-roadmap', JSON.stringify(state));
+
+  const fb = window.__firebase;
+  if (fb) {
+    try {
+      await fb.save(state);
+      showSyncBadge('synced');
+    } catch (e) {
+      console.warn('Firestore write failed:', e);
+      showSyncBadge('local');
+    }
+  } else {
+    showSyncBadge('local');
+  }
+}
+
+// ============================================================
+//  SYNC BADGE
+// ============================================================
+function showSyncBadge(status) {
+  const badge = document.getElementById('sync-badge');
+  if (!badge) return;
+  const map = {
+    synced: { text: '☁️ Збережено', color: '#27ae60' },
+    saving: { text: '⏳ Зберігаємо…', color: '#d4a843' },
+    local:  { text: '💾 Локально',   color: '#64748b' },
+  };
+  const s = map[status] || map.local;
+  badge.textContent = s.text;
+  badge.style.color  = s.color;
+}
+
+// ============================================================
+//  UI HELPERS
+// ============================================================
+function updateStageCounts() {
+  for (let i = 1; i <= 4; i++) {
+    const stage = document.getElementById('stage' + i);
+    if (!stage) continue;
+    const all  = stage.querySelectorAll('.item[data-stage]').length;
+    const done = stage.querySelectorAll('.checkbox.checked').length;
+    const cnt  = document.getElementById('cnt' + i);
+    cnt.textContent = done + '/' + all;
+    if (done === all && all > 0) {
+      cnt.style.background = 'rgba(39,174,96,0.2)';
+      cnt.style.color = '#27ae60';
+    } else {
+      cnt.style.background = 'rgba(255,255,255,0.5)';
+      cnt.style.color = '';
+    }
+  }
+}
+
+function updateProgress() {
+  const pct = totalItems > 0 ? (checkedItems / totalItems * 100) : 0;
+  document.getElementById('done-count').textContent      = checkedItems;
+  document.getElementById('sticky-fill').style.width     = pct + '%';
+  document.getElementById('hero-fill').style.width       = pct + '%';
+  document.getElementById('hero-pct').textContent        = Math.round(pct) + '%';
+  const msg = document.getElementById('celebrate-msg');
+  if      (pct >= 100) { msg.style.opacity='1'; msg.textContent='🎉 Оффер твій!';      }
+  else if (pct >=  75) { msg.style.opacity='1'; msg.textContent='🔥 Майже там!';        }
+  else if (pct >=  50) { msg.style.opacity='1'; msg.textContent='⭐ Чудовий прогрес!'; }
+  else if (pct >=  25) { msg.style.opacity='1'; msg.textContent='💪 Так тримати!';      }
+  else                 { msg.style.opacity='0';                                          }
+}
+
+function toggleStage(id) {
+  document.getElementById(id).classList.toggle('collapsed');
+}
+
+// ============================================================
+//  SPARKLE + CONFETTI
+// ============================================================
+function sparkle(el) {
+  const rect   = el.getBoundingClientRect();
+  const colors = ['#f59e0b','#10b981','#6366f1','#f43f5e','#06b6d4'];
+  const cont   = document.getElementById('confetti-container');
+  for (let i = 0; i < 8; i++) {
+    const p = document.createElement('div');
+    p.className = 'confetti-piece';
+    p.style.cssText = `left:${rect.left+rect.width/2}px;top:${rect.top+rect.height/2}px;background:${colors[i%colors.length]};transform:rotate(${Math.random()*360}deg);`;
+    cont.appendChild(p);
+    const angle = (i/8)*Math.PI*2, d = 40+Math.random()*60;
+    p.animate([
+      {opacity:1, transform:'translate(0,0) rotate(0deg) scale(1)'},
+      {opacity:0, transform:`translate(${Math.cos(angle)*d}px,${Math.sin(angle)*d-30}px) rotate(${Math.random()*360}deg) scale(0.5)`}
+    ], {duration:600, easing:'ease-out'}).onfinish = () => p.remove();
+  }
+}
+
+function showFinish() {
+  const card = document.getElementById('finish-card');
+  card.style.display = 'block';
+  card.scrollIntoView({behavior:'smooth', block:'center'});
+  const colors = ['#f59e0b','#10b981','#6366f1','#f43f5e','#06b6d4','#fff'];
+  const cont   = document.getElementById('confetti-container');
+  for (let i = 0; i < 80; i++) {
+    setTimeout(() => {
+      const p = document.createElement('div');
+      p.className = 'confetti-piece';
+      p.style.cssText = `left:${Math.random()*window.innerWidth}px;top:-10px;background:${colors[Math.floor(Math.random()*colors.length)]};width:${6+Math.random()*8}px;height:${6+Math.random()*8}px;border-radius:${Math.random()>.5?'50%':'2px'};`;
+      cont.appendChild(p);
+      p.animate([
+        {opacity:1, transform:'translateY(0) rotate(0deg)'},
+        {opacity:0, transform:`translateY(${window.innerHeight+20}px) rotate(${Math.random()*720}deg)`}
+      ], {duration:2000+Math.random()*1000, easing:'ease-in'}).onfinish = () => p.remove();
+    }, i*25);
+  }
+}
+</script>
+</body>
+</html>
